@@ -8,4 +8,5 @@ Single-panel cartoon: a dog covered head to toe in sofa
 fluff sits in an exploded sofa, paw raised in oath: "The
 sofa exploded on its own. I tried to stop it." Square,
 bold, legible at thumbnail, denial versus evidence in one
-glance for the pairwise image judge.
+glance for the pairwise image judge. The raised paw
+sells the oath; the fluff sells the guilt.
